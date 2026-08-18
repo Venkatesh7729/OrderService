@@ -22,9 +22,6 @@ public class OrderService {
 
     @Value("${user-service.base-url}")
     private String userServiceBaseUrl;
-
-    @Value("${payment-service.base-url}")
-    private String paymentServiceBaseUrl;
     private final Map<Long, Order> orders = Map.of(
             1001L, new Order(
                     1001L,
